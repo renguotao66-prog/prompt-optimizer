@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Prompt Optimizer"
+  },
+  "extDesc": {
+    "message": "Open-source AI prompt studio: optimize prompts, compare models side by side in Arena, and preview HTML/SVG locally."
+  },
+  "extShortName": {
+    "message": "Prompt Optimizer"
+  }
+} 
